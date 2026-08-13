@@ -1,0 +1,25 @@
+{
+  "match_id": 8000000001,
+  "radiant_win": false,
+  "duration": 2100,
+  "game_mode": 23,
+  "lobby_type": 0,
+  "players": [
+    {
+      "account_id": 123456789,
+      "player_slot": 1,
+      "hero_id": 1,
+      "kills": 2,
+      "deaths": 8,
+      "assists": 4
+    },
+    {
+      "account_id": 111,
+      "player_slot": 128,
+      "hero_id": 2,
+      "kills": 15,
+      "deaths": 1,
+      "assists": 10
+    }
+  ]
+}

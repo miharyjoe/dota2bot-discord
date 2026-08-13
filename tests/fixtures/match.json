@@ -1,0 +1,33 @@
+{
+  "match_id": 8000000000,
+  "radiant_win": true,
+  "duration": 754,
+  "game_mode": 22,
+  "lobby_type": 7,
+  "players": [
+    {
+      "account_id": 123456789,
+      "player_slot": 0,
+      "hero_id": 1,
+      "kills": 12,
+      "deaths": 3,
+      "assists": 8,
+      "net_worth": 18000,
+      "firstblood_claimed": 0,
+      "multi_kills": {},
+      "kill_streaks": {"3": 1}
+    },
+    {
+      "account_id": 987654321,
+      "player_slot": 128,
+      "hero_id": 2,
+      "kills": 4,
+      "deaths": 9,
+      "assists": 2,
+      "net_worth": 9000,
+      "firstblood_claimed": 1,
+      "multi_kills": {},
+      "kill_streaks": {}
+    }
+  ]
+}
